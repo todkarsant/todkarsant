@@ -196,11 +196,13 @@ def create_or_update_issue(body, scan_date):
     else:
         result = subprocess.run(
             ["gh", "api", "repos/todkarsant/todkarsant/issues",
-             "-f", f"title={title}", "-f", f"body={body}",
-             "-f", "labels=[\"scout\"]"],
+             "-f", f"title={title}", "-f", f"body={body}"],
             capture_output=True, text=True, timeout=30,
         )
-        print(f"Created new scout issue")
+        if result.returncode != 0:
+            print(f"Failed to create issue: {result.stderr}")
+        else:
+            print(f"Created new scout issue")
 
 
 def main():
