@@ -31,9 +31,9 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 *Production bugs in AI infrastructure — LLM gateways, observability pipelines, model serving, and GPU compute — across codebases I ramp on in days, not weeks.*
 
-**19 contributions** across **15 repos** · **4 merged**
+**18 contributions** across **14 repos** · **4 merged**
 
-<h4>Model serving & document intelligence · 6/19</h4>
+<h4>Model serving & document intelligence · 6/18</h4>
 
 | Project | Fix | Type | Status |
 | :-- | :-- | :--: | :--: |
@@ -44,7 +44,7 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-Apple-000000?logo=apple&logoColor=white" height="24"> **[coreai-models](https://github.com/apple/coreai-models)** `â˜…2.4k` | [Gemma 4 docs missing minimum RAM per device](https://github.com/apple/coreai-models/pull/561) | `docs` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Qualcomm-3253DC?logo=qualcomm&logoColor=white" height="24"> **[ai-hub-models](https://github.com/qualcomm/ai-hub-models)** `★ 1.3k` | [CLI commands lacked machine-readable output](https://github.com/qualcomm/ai-hub-models/pull/377) | `feature` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>LLM gateway & runtime · 5/19</h4>
+<h4>LLM gateway & runtime · 4/18</h4>
 
 | Project | Fix | Type | Status |
 | :-- | :-- | :--: | :--: |
@@ -52,15 +52,14 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `â˜…63k` | [Unsupported providers crashed file endpoints with 500s](https://github.com/BerriAI/litellm/pull/52850) | `error propagation` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `â˜…63k` | [Invalid duration suffixes silently corrupted budget resets](https://github.com/BerriAI/litellm/pull/52851) | `backward compat` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `â˜…63k` | [Batch listing errors reported wrong HTTP method from copy-paste](https://github.com/BerriAI/litellm/pull/53337) | `error handler` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
-| <img src="https://img.shields.io/badge/-Microsoft-0078D4?logo=microsoft&logoColor=white" height="24"> **[semantic-kernel](https://github.com/microsoft/semantic-kernel)** `â˜…28.8k` | [Ollama tool calls silently dropped plugin names](https://github.com/microsoft/semantic-kernel/pull/14836) | `data integrity` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AI observability & cost · 1/19</h4>
+<h4>AI observability & cost · 1/18</h4>
 
 | Project | Fix | Type | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-OpenLIT-4A90D9?logo=opentelemetry&logoColor=white" height="24"> **[openlit](https://github.com/openlit/openlit)** `â˜…3.1k` | [Finish reasons leaked Python enum repr into telemetry](https://github.com/openlit/openlit/pull/1975) | `data integrity` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AI security & agents · 7/19</h4>
+<h4>AI security & agents · 7/18</h4>
 
 | Project | Fix | Type | Status |
 | :-- | :-- | :--: | :--: |
