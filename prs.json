@@ -151,7 +151,7 @@
     "display_name": "docling",
     "stars": "\u2605 70k",
     "description": "Document conversion SDK for gen AI",
-    "fix": "Streaming VLM requests missing usage data — stream_options not sent",
+    "fix": "Streaming VLM requests missing usage data \u00e2\u20ac\u201d stream_options not sent",
     "domain": "Model Serving & Document Intelligence",
     "fix_type": "bug fix"
   },
@@ -161,7 +161,7 @@
     "number": 297,
     "badge": "<img src=\"https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white\" height=\"24\">",
     "display_name": "docling-jobkit",
-    "stars": "\u2605 —",
+    "stars": "\u2605 \u00e2\u20ac\u201d",
     "description": "Job execution engine for Docling conversions",
     "fix": "PLACEHOLDER mode still embedded full image data in JSON output",
     "domain": "Model Serving & Document Intelligence",
@@ -186,7 +186,7 @@
     "badge": "<img src=\"https://img.shields.io/badge/-Qualcomm-3253DC?logo=qualcomm&logoColor=white\" height=\"24\">",
     "display_name": "aimet",
     "stars": "\u2605 2.7k",
-    "description": "AI Model Efficiency Toolkit — quantization and pruning",
+    "description": "AI Model Efficiency Toolkit \u00e2\u20ac\u201d quantization and pruning",
     "fix": "ONNX export assigned encodings out of order on non-topological graphs",
     "domain": "Model Serving & Document Intelligence",
     "fix_type": "bug fix"
@@ -406,6 +406,18 @@
     "description": "Agent plugin and skill system",
     "fix": "Dollar-digit sequences in skill text triggered shell argument substitution",
     "domain": "AI Security & Agents",
+    "fix_type": "bug fix"
+  },
+  {
+    "owner": "ROCm",
+    "repo": "rocm-libraries",
+    "number": 17261,
+    "badge": "<img src=\"https://img.shields.io/badge/-ROCm-ED1C24?logo=amd&logoColor=white\" height=\"24\">",
+    "display_name": "rocm-libraries",
+    "stars": "\u2605 487",
+    "description": "AMD ROCm GPU compute libraries monorepo",
+    "fix": "Direct exec-mask replacement left first span ungrouped, breaking DAG scheduler edges",
+    "domain": "GPU Compute & Compiler",
     "fix_type": "bug fix"
   }
 ]
