@@ -27,5 +27,14 @@
   {"owner": "ROCm", "repo": "AMDMIGraphX", "competition": "slow"},
   {"owner": "docling-project", "repo": "docling-serve", "competition": "normal"},
   {"owner": "docling-project", "repo": "docling-mcp", "competition": "slow"},
-  {"owner": "IBM", "repo": "mcp-context-forge", "competition": "normal"}
+  {"owner": "IBM", "repo": "mcp-context-forge", "competition": "normal"},
+  {"owner": "microsoft", "repo": "Conversation-Knowledge-Mining-Solution-Accelerator", "competition": "slow"},
+  {"owner": "Azure-Samples", "repo": "Azure-Language-OpenAI-Conversational-Agent-Accelerator", "competition": "slow"},
+  {"owner": "microsoft", "repo": "Modernize-your-code-solution-accelerator", "competition": "slow"},
+  {"owner": "microsoft", "repo": "Build-your-own-copilot-Solution-Accelerator", "competition": "slow"},
+  {"owner": "microsoft", "repo": "content-generation-solution-accelerator", "competition": "slow"},
+  {"owner": "microsoft", "repo": "content-processing-solution-accelerator", "competition": "slow"},
+  {"owner": "microsoft", "repo": "Multi-Agent-Custom-Automation-Engine-Solution-Accelerator", "competition": "slow"},
+  {"owner": "Azure-Samples", "repo": "get-started-with-ai-agents", "competition": "slow"},
+  {"owner": "Azure-Samples", "repo": "get-started-with-ai-chat", "competition": "slow"}
 ]
