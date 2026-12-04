@@ -31,9 +31,9 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 *Production bugs in AI infrastructure — LLM gateways, observability pipelines, model serving, and GPU compute — across codebases I ramp on in days, not weeks.*
 
-**34 contributions** across **19 repos** · **5 merged**
+**33 contributions** across **19 repos** · **5 merged**
 
-<h4>Model serving & document intelligence · 9/34</h4>
+<h4>Model serving & document intelligence · 9/33</h4>
 
 | Project | Fix | Type | Status |
 | :-- | :-- | :--: | :--: |
@@ -47,7 +47,7 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-Apple-000000?logo=apple&logoColor=white" height="24"> **[coreai-models](https://github.com/apple/coreai-models)** `★ 2.4k` | [Gemma 4 docs missing minimum RAM per device](https://github.com/apple/coreai-models/pull/561) | `docs` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Qualcomm-3253DC?logo=qualcomm&logoColor=white" height="24"> **[aimet](https://github.com/qualcomm/aimet)** `★ 2.7k` | [ONNX export assigned encodings out of order on non-topological graphs](https://github.com/qualcomm/aimet/pull/4153) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>LLM gateway & runtime · 9/34</h4>
+<h4>LLM gateway & runtime · 9/33</h4>
 
 | Project | Fix | Type | Status |
 | :-- | :-- | :--: | :--: |
@@ -61,18 +61,17 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-IBM-052FAD?logo=ibm&logoColor=white" height="24"> **[mcp-context-forge](https://github.com/IBM/mcp-context-forge)** `★ 4.9k` | [Non-object request body schemas broke REST tools called via MCP](https://github.com/IBM/mcp-context-forge/pull/7795) | `type handling` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white" height="24"> **[awslabs/mcp](https://github.com/awslabs/mcp)** `★ 10k` | [Enum-typed Lambda handler params had no JSON Schema type field](https://github.com/awslabs/mcp/pull/5222) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AI observability & cost · 1/34</h4>
+<h4>AI observability & cost · 1/33</h4>
 
 | Project | Fix | Type | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-OpenLIT-4A90D9?logo=opentelemetry&logoColor=white" height="24"> **[openlit](https://github.com/openlit/openlit)** `★ 3.1k` | [Finish reasons leaked Python enum repr into telemetry](https://github.com/openlit/openlit/pull/1975) | `data integrity` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AI security & agents · 14/34</h4>
+<h4>AI security & agents · 13/33</h4>
 
 | Project | Fix | Type | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white" height="24"> **[garak](https://github.com/NVIDIA/garak)** `★ 10k` | [Homoglyph detector missed non-English refusals](https://github.com/NVIDIA/garak/pull/2424) | `detector migration` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
-| <img src="https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white" height="24"> **[garak](https://github.com/NVIDIA/garak)** `★ 10k` | [GoogleTranslator auth_kwargs used before assignment on first call](https://github.com/NVIDIA/garak/pull/2597) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white" height="24"> **[garak](https://github.com/NVIDIA/garak)** `★ 10k` | [Ollama HTTP 400/401/403 errors retried instead of failing fast](https://github.com/NVIDIA/garak/pull/2598) | `error handling` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white" height="24"> **[garak](https://github.com/NVIDIA/garak)** `★ 10k` | [Mistral HTTP 400/404 errors retried instead of failing fast](https://github.com/NVIDIA/garak/pull/2599) | `error handling` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white" height="24"> **[garak](https://github.com/NVIDIA/garak)** `★ 10k` | [SQLiSuccess matched substrings like 'unsuccessful' as SQL injections](https://github.com/NVIDIA/garak/pull/2600) | `false positive fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
@@ -86,7 +85,7 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-Microsoft-0078D4?logo=microsoft&logoColor=white" height="24"> **[presidio](https://github.com/data-privacy-stack/presidio)** `★ 12k` | [SgFinRecognizer accepted structurally valid but checksum-invalid NRICs](https://github.com/data-privacy-stack/presidio/pull/2591) | `recognizer` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white" height="24"> **[agent-plugins](https://github.com/awslabs/agent-plugins)** `★ 953` | [Dollar-digit sequences in skill text triggered shell argument substitution](https://github.com/awslabs/agent-plugins/pull/313) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>GPU Compute & Compiler · 1/34</h4>
+<h4>GPU Compute & Compiler · 1/33</h4>
 
 | Project | Fix | Type | Status |
 | :-- | :-- | :--: | :--: |
