@@ -237,7 +237,8 @@
     "description": "Optimized ML models for Qualcomm AI Hub",
     "fix": "CLI commands lacked machine-readable output",
     "domain": "Model Serving & Document Intelligence",
-    "fix_type": "feature"
+    "fix_type": "feature",
+    "merged_override": true
   },
   {
     "owner": "docling-project",

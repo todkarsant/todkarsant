@@ -68,6 +68,10 @@ def gh_get(path):
 
 def get_pr_status(pr):
     """Return: merged, approved, in_review, closed, or inaccessible."""
+    # Manual override for PRs merged via cherry-pick (merged_at stays null on GitHub)
+    if pr.get("merged_override"):
+        return "merged"
+
     owner, repo, number = pr["owner"], pr["repo"], pr["number"]
 
     data = gh_get(f"/repos/{owner}/{repo}/pulls/{number}")
