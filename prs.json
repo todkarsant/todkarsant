@@ -419,5 +419,53 @@
     "fix": "Direct exec-mask replacement left first span ungrouped, breaking DAG scheduler edges",
     "domain": "GPU Compute & Compiler",
     "fix_type": "bug fix"
+  },
+  {
+    "owner": "docling-project",
+    "repo": "docling-mcp",
+    "number": 163,
+    "badge": "<img src=\"https://img.shields.io/badge/-docling--mcp-0057B7?logo=ibm&logoColor=white\" height=\"24\">",
+    "display_name": "docling-mcp",
+    "stars": "\u2605 805",
+    "description": "MCP server for Docling document conversion",
+    "fix": "Cold-start model loading exceeded MCP timeout; --preload-models flag moves cost to server startup",
+    "domain": "AI Document Processing",
+    "fix_type": "feature"
+  },
+  {
+    "owner": "aws",
+    "repo": "aws-step-functions-data-science-sdk-python",
+    "number": 205,
+    "badge": "<img src=\"https://img.shields.io/badge/-Step%20Functions%20SDK-FF9900?logo=amazonaws&logoColor=white\" height=\"24\">",
+    "display_name": "aws-step-functions-data-science-sdk-python",
+    "stars": "\u2605 301",
+    "description": "ML workflow orchestration with Step Functions",
+    "fix": "Package import silenced all third-party loggers by mutating root logger level",
+    "domain": "AWS ML Infrastructure",
+    "fix_type": "bug"
+  },
+  {
+    "owner": "awslabs",
+    "repo": "agentcore-samples",
+    "number": 2457,
+    "badge": "<img src=\"https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white\" height=\"24\">",
+    "display_name": "agentcore-samples",
+    "stars": "\u2605 3.6k",
+    "description": "Bedrock AgentCore examples and infrastructure",
+    "fix": "WebSearch tool lookup silently exited 0 on failure; now exits nonzero so callers can detect the error",
+    "domain": "AWS AI Agents",
+    "fix_type": "bug"
+  },
+  {
+    "owner": "awslabs",
+    "repo": "agentcore-samples",
+    "number": 2458,
+    "badge": "<img src=\"https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white\" height=\"24\">",
+    "display_name": "agentcore-samples",
+    "stars": "\u2605 3.6k",
+    "description": "Bedrock AgentCore examples and infrastructure",
+    "fix": "README referenced memory_observability.py that no longer exists in the repo",
+    "domain": "AWS AI Agents",
+    "fix_type": "docs"
   }
 ]
