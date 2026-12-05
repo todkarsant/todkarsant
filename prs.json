@@ -467,5 +467,17 @@
     "fix": "README referenced memory_observability.py that no longer exists in the repo",
     "domain": "AWS AI Agents",
     "fix_type": "docs"
+  },
+  {
+    "owner": "protectai",
+    "repo": "modelscan",
+    "number": 400,
+    "badge": "<img src=\"https://img.shields.io/badge/-modelscan-DC143C?logo=shield&logoColor=white\" height=\"24\">",
+    "display_name": "modelscan",
+    "stars": "\u2605 801",
+    "description": "Security scanning for ML models",
+    "fix": "Skip category name was absent from __str__; now shows [SCAN_NOT_SUPPORTED] etc. so users see why a file was skipped",
+    "domain": "AI Security",
+    "fix_type": "bug"
   }
 ]
