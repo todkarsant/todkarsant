@@ -510,5 +510,17 @@
     "fix": "QdrantCollection == None / != None filter crashed with Pydantic ValidationError; now uses FieldCondition(is_null=) for null payload checks",
     "domain": "AI Agents & Memory",
     "fix_type": "bug"
+  },
+  {
+    "owner": "microsoft",
+    "repo": "semantic-kernel",
+    "number": 15008,
+    "badge": "<img src=\"https://img.shields.io/badge/-semantic--kernel-00BCF2?logo=microsoft&logoColor=white\" height=\"24\">",
+    "display_name": "semantic-kernel",
+    "stars": "★ 28.8k",
+    "description": "Integrate LLM technology into apps quickly — plugins, planners, memory",
+    "fix": "pybars4 (CVE-2026-119716) made optional via new handlebars extra; HandlebarsPromptTemplate raises ImportError with install hint when absent",
+    "domain": "AI Agents & Security",
+    "fix_type": "security"
   }
 ]
