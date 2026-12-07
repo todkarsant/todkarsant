@@ -31,7 +31,7 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 *Production bugs in AI infrastructure — LLM gateways, observability pipelines, model serving, and GPU compute — across codebases I ramp on in days, not weeks.*
 
-**37 contributions** across **24 repos** · **6 merged**
+**37 contributions** across **24 repos** · **6 merged** · **2 approved**
 
 <h4>Model serving & document intelligence · 9/37</h4>
 
@@ -46,6 +46,13 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling](https://github.com/docling-project/docling)** `★ 70k` | [Streaming VLM requests missing usage data â€” stream_options not sent](https://github.com/docling-project/docling/pull/5736) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-jobkit](https://github.com/docling-project/docling-jobkit)** `★ â€”` | [PLACEHOLDER mode still embedded full image data in JSON output](https://github.com/docling-project/docling-jobkit/pull/297) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Apple-000000?logo=apple&logoColor=white" height="24"> **[coreai-models](https://github.com/apple/coreai-models)** `★ 2.4k` | [Gemma 4 docs missing minimum RAM per device](https://github.com/apple/coreai-models/pull/561) | `docs` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
+
+<h4>AWS AI Agents · 2/37</h4>
+
+| Project | Fix | Type/Description | Status |
+| :-- | :-- | :--: | :--: |
+| <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [WebSearch tool lookup silently exited 0 on failure; now exits nonzero so callers can detect the error](https://github.com/awslabs/agentcore-samples/pull/2457) | `bug` | ![approved](https://img.shields.io/badge/approved-0969da?style=flat-square) |
+| <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [README referenced memory_observability.py that no longer exists in the repo](https://github.com/awslabs/agentcore-samples/pull/2458) | `docs` | ![approved](https://img.shields.io/badge/approved-0969da?style=flat-square) |
 
 <h4>LLM gateway & runtime · 9/37</h4>
 
@@ -99,13 +106,6 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-Step%20Functions%20SDK-FF9900?logo=amazonaws&logoColor=white" height="24"> **[aws-step-functions-data-science-sdk-python](https://github.com/aws/aws-step-functions-data-science-sdk-python)** `★ 301` | [Package import silenced all third-party loggers by mutating root logger level](https://github.com/aws/aws-step-functions-data-science-sdk-python/pull/205) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
-
-<h4>AWS AI Agents · 2/37</h4>
-
-| Project | Fix | Type/Description | Status |
-| :-- | :-- | :--: | :--: |
-| <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [WebSearch tool lookup silently exited 0 on failure; now exits nonzero so callers can detect the error](https://github.com/awslabs/agentcore-samples/pull/2457) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
-| <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [README referenced memory_observability.py that no longer exists in the repo](https://github.com/awslabs/agentcore-samples/pull/2458) | `docs` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>AI Security · 1/37</h4>
 
