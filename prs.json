@@ -129,7 +129,8 @@
     "description": "AMD ROCm GPU libraries",
     "fix": "hipDNN Python bindings missing Graph lifecycle APIs",
     "domain": "Model Serving & Document Intelligence",
-    "fix_type": "API bindings"
+    "fix_type": "API bindings",
+    "case_study": "case-studies/amd-rocm-hipdnn-python-bindings.md"
   },
   {
     "owner": "docling-project",
@@ -141,7 +142,8 @@
     "description": "Document conversion SDK for gen AI",
     "fix": "Non-Unicode .msg files crashed the email parser",
     "domain": "Model Serving & Document Intelligence",
-    "fix_type": "crash fix"
+    "fix_type": "crash fix",
+    "case_study": "case-studies/docling-unicode-msg-crash.md"
   },
   {
     "owner": "docling-project",
@@ -190,7 +192,8 @@
     "fix": "ONNX export assigned encodings out of order on non-topological graphs",
     "domain": "Model Serving & Document Intelligence",
     "fix_type": "bug fix",
-    "merged_override": true
+    "merged_override": true,
+    "case_study": "case-studies/qualcomm-aimet-onnx-encoding-order.md"
   },
   {
     "owner": "qualcomm",
@@ -203,7 +206,8 @@
     "fix": "CLI commands lacked machine-readable output",
     "domain": "Model Serving & Document Intelligence",
     "fix_type": "feature",
-    "merged_override": true
+    "merged_override": true,
+    "case_study": "case-studies/qualcomm-ai-hub-json-cli.md"
   },
   {
     "owner": "docling-project",
@@ -215,7 +219,8 @@
     "description": "Running Docling as an API service",
     "fix": "Fallback filename suffix and version response typo",
     "domain": "Model Serving & Document Intelligence",
-    "fix_type": "bug fix"
+    "fix_type": "bug fix",
+    "case_study": "case-studies/docling-serve-filename-suffix-version.md"
   },
   {
     "owner": "docling-project",
@@ -227,7 +232,8 @@
     "description": "Running Docling as an API service",
     "fix": "Scratch dir cleanup condition inverted — leaked temp dirs",
     "domain": "Model Serving & Document Intelligence",
-    "fix_type": "bug fix"
+    "fix_type": "bug fix",
+    "case_study": "case-studies/docling-serve-scratch-dir-cleanup.md"
   },
   {
     "owner": "NVIDIA",

@@ -5,7 +5,7 @@
 **Target branch:** `develop`  
 **Author:** `todkarsant`
 
-> **Status at profile update (17 November 2026):** A maintainer posted an approval (LGTM), while GitHub still reported the pull request as open. This case study therefore describes an approved upstream contribution, not a merged PR.
+> **Status:** Merged on 24 November 2026 (GitHub confirmed `merged: true`).
 
 ## 1. Context
 
@@ -55,7 +55,7 @@ The upstream review involved concrete engineering feedback, including:
 - Applying Black formatting.
 - Rebasing after upstream changes and resolving conflicts while preserving the required API and test changes.
 
-The latest visible review from the maintainer was **“LGTM! Thanks for all the updates!”** on 17 November 2026. GitHub still reported the PR as open at the time this case study was prepared.
+The maintainer posted **”LGTM! Thanks for all the updates!”** on 17 November 2026. The PR was merged on 24 November 2026.
 
 ## 5. Engineering relevance
 
@@ -76,7 +76,7 @@ This contribution should be described precisely:
 - It extends hipDNN's Python bindings; it is not a new GPU kernel implementation.
 - It does not by itself demonstrate GPU performance optimisation.
 - GPU-specific execution coverage depends on the appropriate AMD GPU and build configuration.
-- The upstream PR's current state should be checked before describing it as merged.
+- The PR is confirmed merged. GPU-specific test coverage still depends on the AMD GPU and build configuration described in the PR.
 
 ## 7. Primary evidence
 

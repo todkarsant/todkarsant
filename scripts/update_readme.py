@@ -109,10 +109,15 @@ def build_row(pr, status):
     pr_url = f"{url}/pull/{number}"
     badge = STATUS_BADGES.get(status, STATUS_BADGES["in_review"])
     fix_type = pr.get("fix_type", "")
+    case_study = pr.get("case_study", "")
+    if status == "merged" and case_study:
+        type_cell = f'[`{fix_type}`]({case_study})'
+    else:
+        type_cell = f'`{fix_type}`'
     return (
         f'| {pr["badge"]} **[{pr["display_name"]}]({url})** '
         f'`{pr["stars"]}` | [{pr["fix"]}]({pr_url}) | '
-        f'`{fix_type}` | {badge} |'
+        f'{type_cell} | {badge} |'
     )
 
 
@@ -140,7 +145,7 @@ def build_domain_section(domain, prs_with_status, total):
     lines = [
         header,
         "",
-        "| Project | Fix | Type | Status |",
+        "| Project | Fix | Type/Description | Status |",
         "| :-- | :-- | :--: | :--: |",
     ]
     for pr, status in prs_with_status:
