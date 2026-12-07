@@ -35,21 +35,21 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 <h4>Model serving & document intelligence · 9/35</h4>
 
-| Project | Fix | Type | Status |
+| Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
-| <img src="https://img.shields.io/badge/-AMD-ED1C24?logo=amd&logoColor=white" height="24"> **[rocm-libraries](https://github.com/ROCm/rocm-libraries)** `★ 470` | [hipDNN Python bindings missing Graph lifecycle APIs](https://github.com/ROCm/rocm-libraries/pull/15453) | `API bindings` | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
-| <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling](https://github.com/docling-project/docling)** `★ 70k` | [Non-Unicode .msg files crashed the email parser](https://github.com/docling-project/docling/pull/5439) | `crash fix` | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
-| <img src="https://img.shields.io/badge/-Qualcomm-3253DC?logo=qualcomm&logoColor=white" height="24"> **[aimet](https://github.com/qualcomm/aimet)** `★ 2.7k` | [ONNX export assigned encodings out of order on non-topological graphs](https://github.com/qualcomm/aimet/pull/4153) | `bug fix` | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
-| <img src="https://img.shields.io/badge/-Qualcomm-3253DC?logo=qualcomm&logoColor=white" height="24"> **[ai-hub-models](https://github.com/qualcomm/ai-hub-models)** `★ 1.3k` | [CLI commands lacked machine-readable output](https://github.com/qualcomm/ai-hub-models/pull/377) | `feature` | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
-| <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-serve](https://github.com/docling-project/docling-serve)** `★ 1.9k` | [Fallback filename suffix and version response typo](https://github.com/docling-project/docling-serve/pull/789) | `bug fix` | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
-| <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-serve](https://github.com/docling-project/docling-serve)** `★ 1.9k` | [Scratch dir cleanup condition inverted — leaked temp dirs](https://github.com/docling-project/docling-serve/pull/790) | `bug fix` | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
+| <img src="https://img.shields.io/badge/-AMD-ED1C24?logo=amd&logoColor=white" height="24"> **[rocm-libraries](https://github.com/ROCm/rocm-libraries)** `★ 470` | [hipDNN Python bindings missing Graph lifecycle APIs](https://github.com/ROCm/rocm-libraries/pull/15453) | [`API bindings`](case-studies/amd-rocm-hipdnn-python-bindings.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
+| <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling](https://github.com/docling-project/docling)** `★ 70k` | [Non-Unicode .msg files crashed the email parser](https://github.com/docling-project/docling/pull/5439) | [`crash fix`](case-studies/docling-unicode-msg-crash.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
+| <img src="https://img.shields.io/badge/-Qualcomm-3253DC?logo=qualcomm&logoColor=white" height="24"> **[aimet](https://github.com/qualcomm/aimet)** `★ 2.7k` | [ONNX export assigned encodings out of order on non-topological graphs](https://github.com/qualcomm/aimet/pull/4153) | [`bug fix`](case-studies/qualcomm-aimet-onnx-encoding-order.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
+| <img src="https://img.shields.io/badge/-Qualcomm-3253DC?logo=qualcomm&logoColor=white" height="24"> **[ai-hub-models](https://github.com/qualcomm/ai-hub-models)** `★ 1.3k` | [CLI commands lacked machine-readable output](https://github.com/qualcomm/ai-hub-models/pull/377) | [`feature`](case-studies/qualcomm-ai-hub-json-cli.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
+| <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-serve](https://github.com/docling-project/docling-serve)** `★ 1.9k` | [Fallback filename suffix and version response typo](https://github.com/docling-project/docling-serve/pull/789) | [`bug fix`](case-studies/docling-serve-filename-suffix-version.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
+| <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-serve](https://github.com/docling-project/docling-serve)** `★ 1.9k` | [Scratch dir cleanup condition inverted — leaked temp dirs](https://github.com/docling-project/docling-serve/pull/790) | [`bug fix`](case-studies/docling-serve-scratch-dir-cleanup.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling](https://github.com/docling-project/docling)** `★ 70k` | [Streaming VLM requests missing usage data â€” stream_options not sent](https://github.com/docling-project/docling/pull/5736) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-jobkit](https://github.com/docling-project/docling-jobkit)** `★ â€”` | [PLACEHOLDER mode still embedded full image data in JSON output](https://github.com/docling-project/docling-jobkit/pull/297) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Apple-000000?logo=apple&logoColor=white" height="24"> **[coreai-models](https://github.com/apple/coreai-models)** `★ 2.4k` | [Gemma 4 docs missing minimum RAM per device](https://github.com/apple/coreai-models/pull/561) | `docs` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>LLM gateway & runtime · 9/35</h4>
 
-| Project | Fix | Type | Status |
+| Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `★ 63k` | [Missing images in Nova Canvas triggered retryable 500s instead of 400s](https://github.com/BerriAI/litellm/pull/52542) | `error propagation` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `★ 63k` | [Unsupported providers crashed file endpoints with 500s](https://github.com/BerriAI/litellm/pull/52850) | `error propagation` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
@@ -63,13 +63,13 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 <h4>AI observability & cost · 1/35</h4>
 
-| Project | Fix | Type | Status |
+| Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-OpenLIT-4A90D9?logo=opentelemetry&logoColor=white" height="24"> **[openlit](https://github.com/openlit/openlit)** `★ 3.1k` | [Finish reasons leaked Python enum repr into telemetry](https://github.com/openlit/openlit/pull/1975) | `data integrity` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>AI security & agents · 10/35</h4>
 
-| Project | Fix | Type | Status |
+| Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white" height="24"> **[garak](https://github.com/NVIDIA/garak)** `★ 10k` | [Ollama HTTP 400/401/403 errors retried instead of failing fast](https://github.com/NVIDIA/garak/pull/2598) | `error handling` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-ServiceNow-62D84E?logo=servicenow&logoColor=white" height="24"> **[AgentLab](https://github.com/ServiceNow/AgentLab)** `★ 668` | [LLM calls had no carbon or energy tracking](https://github.com/ServiceNow/AgentLab/pull/343) | `observability` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
@@ -84,32 +84,32 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 <h4>GPU Compute & Compiler · 1/35</h4>
 
-| Project | Fix | Type | Status |
+| Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-ROCm-ED1C24?logo=amd&logoColor=white" height="24"> **[rocm-libraries](https://github.com/ROCm/rocm-libraries)** `★ 487` | [Direct exec-mask replacement left first span ungrouped, breaking DAG scheduler edges](https://github.com/ROCm/rocm-libraries/pull/17261) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>AI Document Processing · 1/35</h4>
 
-| Project | Fix | Type | Status |
+| Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-docling--mcp-0057B7?logo=ibm&logoColor=white" height="24"> **[docling-mcp](https://github.com/docling-project/docling-mcp)** `★ 805` | [Cold-start model loading exceeded MCP timeout; --preload-models flag moves cost to server startup](https://github.com/docling-project/docling-mcp/pull/163) | `feature` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>AWS ML Infrastructure · 1/35</h4>
 
-| Project | Fix | Type | Status |
+| Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-Step%20Functions%20SDK-FF9900?logo=amazonaws&logoColor=white" height="24"> **[aws-step-functions-data-science-sdk-python](https://github.com/aws/aws-step-functions-data-science-sdk-python)** `★ 301` | [Package import silenced all third-party loggers by mutating root logger level](https://github.com/aws/aws-step-functions-data-science-sdk-python/pull/205) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>AWS AI Agents · 2/35</h4>
 
-| Project | Fix | Type | Status |
+| Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [WebSearch tool lookup silently exited 0 on failure; now exits nonzero so callers can detect the error](https://github.com/awslabs/agentcore-samples/pull/2457) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [README referenced memory_observability.py that no longer exists in the repo](https://github.com/awslabs/agentcore-samples/pull/2458) | `docs` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>AI Security · 1/35</h4>
 
-| Project | Fix | Type | Status |
+| Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-modelscan-DC143C?logo=shield&logoColor=white" height="24"> **[modelscan](https://github.com/protectai/modelscan)** `★ 801` | [Skip category name was absent from __str__; now shows [SCAN_NOT_SUPPORTED] etc. so users see why a file was skipped](https://github.com/protectai/modelscan/pull/400) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
