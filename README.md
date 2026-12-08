@@ -31,7 +31,7 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 *Production bugs in AI infrastructure — LLM gateways, observability pipelines, model serving, and GPU compute — across codebases I ramp on in days, not weeks.*
 
-**37 contributions** across **24 repos** · **6 merged** · **2 approved**
+**37 contributions** across **24 repos** · **6 merged** · **1 approved**
 
 <h4>Model serving & document intelligence · 9/37</h4>
 
@@ -51,8 +51,8 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
-| <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [WebSearch tool lookup silently exited 0 on failure; now exits nonzero so callers can detect the error](https://github.com/awslabs/agentcore-samples/pull/2457) | `bug` | ![approved](https://img.shields.io/badge/approved-0969da?style=flat-square) |
 | <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [README referenced memory_observability.py that no longer exists in the repo](https://github.com/awslabs/agentcore-samples/pull/2458) | `docs` | ![approved](https://img.shields.io/badge/approved-0969da?style=flat-square) |
+| <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [WebSearch tool lookup silently exited 0 on failure; now exits nonzero so callers can detect the error](https://github.com/awslabs/agentcore-samples/pull/2457) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>LLM gateway & runtime · 9/37</h4>
 
