@@ -117,7 +117,9 @@
     "description": "AI observability and cost optimization",
     "fix": "Finish reasons leaked Python enum repr into telemetry",
     "domain": "AI Observability & Cost",
-    "fix_type": "data integrity"
+    "fix_type": "data integrity",
+    "status": "closed",
+    "close_reason": "Upstream already added _finish_reason_value helper (AmanAgarwal041, 2026-12-08)"
   },
   {
     "owner": "ROCm",
