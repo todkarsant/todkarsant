@@ -110,7 +110,7 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
-| <img src="https://img.shields.io/badge/-semantic--kernel-00BCF2?logo=microsoft&logoColor=white" height="24"> **[semantic-kernel](https://github.com/microsoft/semantic-kernel)** `★ 28.8k` | [QdrantCollection == None / != None filter crashed with Pydantic ValidationError; now uses FieldCondition(is_null=) for null payload checks](https://github.com/microsoft/semantic-kernel/pull/15007) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
+| <img src="https://img.shields.io/badge/-semantic--kernel-00BCF2?logo=microsoft&logoColor=white" height="24"> **[semantic-kernel](https://github.com/microsoft/semantic-kernel)** `★ 28.8k` | [QdrantCollection == None / != None filter crashed with Pydantic ValidationError; uses IsNullCondition(is_null=PayloadField(key=...)) — FieldCondition.is_null absent in qdrant-client 1.10–1.12](https://github.com/microsoft/semantic-kernel/pull/15007) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>AI Agents & Security · 1/35</h4>
 
