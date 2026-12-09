@@ -509,7 +509,7 @@
     "display_name": "semantic-kernel",
     "stars": "★ 28.8k",
     "description": "Integrate LLM technology into apps quickly — plugins, planners, memory",
-    "fix": "QdrantCollection == None / != None filter crashed with Pydantic ValidationError; now uses FieldCondition(is_null=) for null payload checks",
+    "fix": "QdrantCollection == None / != None filter crashed with Pydantic ValidationError; uses IsNullCondition(is_null=PayloadField(key=...)) — FieldCondition.is_null absent in qdrant-client 1.10–1.12",
     "domain": "AI Agents & Memory",
     "fix_type": "bug"
   },
