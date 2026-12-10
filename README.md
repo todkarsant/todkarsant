@@ -31,9 +31,9 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 *Production bugs in AI infrastructure — LLM gateways, observability pipelines, model serving, and GPU compute — across codebases I ramp on in days, not weeks.*
 
-**35 contributions** across **22 repos** · **7 merged** · **1 approved**
+**34 contributions** across **22 repos** · **7 merged** · **1 approved**
 
-<h4>Model serving & document intelligence · 9/35</h4>
+<h4>Model serving & document intelligence · 9/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
@@ -47,18 +47,17 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling](https://github.com/docling-project/docling)** `★ 70k` | [Streaming VLM requests missing usage data â€” stream_options not sent](https://github.com/docling-project/docling/pull/5736) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-jobkit](https://github.com/docling-project/docling-jobkit)** `★ â€”` | [PLACEHOLDER mode still embedded full image data in JSON output](https://github.com/docling-project/docling-jobkit/pull/297) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AWS AI Agents · 2/35</h4>
+<h4>AWS AI Agents · 2/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [README referenced memory_observability.py that no longer exists in the repo](https://github.com/awslabs/agentcore-samples/pull/2458) | `docs` | ![approved](https://img.shields.io/badge/approved-0969da?style=flat-square) |
 | <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [WebSearch tool lookup silently exited 0 on failure; now exits nonzero so callers can detect the error](https://github.com/awslabs/agentcore-samples/pull/2457) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>LLM gateway & runtime · 9/35</h4>
+<h4>LLM gateway & runtime · 8/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
-| <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `★ 63k` | [Missing images in Nova Canvas triggered retryable 500s instead of 400s](https://github.com/BerriAI/litellm/pull/52542) | `error propagation` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `★ 63k` | [Unsupported providers crashed file endpoints with 500s](https://github.com/BerriAI/litellm/pull/52850) | `error propagation` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `★ 63k` | [Invalid duration suffixes silently corrupted budget resets](https://github.com/BerriAI/litellm/pull/52851) | `backward compat` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `★ 63k` | [Batch listing errors reported wrong HTTP method from copy-paste](https://github.com/BerriAI/litellm/pull/53337) | `error handler` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
@@ -68,7 +67,7 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-IBM-052FAD?logo=ibm&logoColor=white" height="24"> **[mcp-context-forge](https://github.com/IBM/mcp-context-forge)** `★ 4.9k` | [Non-object request body schemas broke REST tools called via MCP](https://github.com/IBM/mcp-context-forge/pull/7795) | `type handling` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white" height="24"> **[awslabs/mcp](https://github.com/awslabs/mcp)** `★ 10k` | [Enum-typed Lambda handler params had no JSON Schema type field](https://github.com/awslabs/mcp/pull/5222) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AI security & agents · 9/35</h4>
+<h4>AI security & agents · 9/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
@@ -82,37 +81,37 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white" height="24"> **[agent-plugins](https://github.com/awslabs/agent-plugins)** `★ 953` | [Dollar-digit sequences in skill text triggered shell argument substitution](https://github.com/awslabs/agent-plugins/pull/313) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white" height="24"> **[garak](https://github.com/NVIDIA/garak)** `★ 10k` | [Ollama HTTP 400/401/403 errors retried instead of failing fast; auth error message references active key location](https://github.com/NVIDIA/garak/pull/2622) | `error handling` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>GPU Compute & Compiler · 1/35</h4>
+<h4>GPU Compute & Compiler · 1/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-ROCm-ED1C24?logo=amd&logoColor=white" height="24"> **[rocm-libraries](https://github.com/ROCm/rocm-libraries)** `★ 487` | [Direct exec-mask replacement left first span ungrouped, breaking DAG scheduler edges](https://github.com/ROCm/rocm-libraries/pull/17261) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AI Document Processing · 1/35</h4>
+<h4>AI Document Processing · 1/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-docling--mcp-0057B7?logo=ibm&logoColor=white" height="24"> **[docling-mcp](https://github.com/docling-project/docling-mcp)** `★ 805` | [Cold-start model loading exceeded MCP timeout; --preload-models flag moves cost to server startup](https://github.com/docling-project/docling-mcp/pull/163) | `feature` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AWS ML Infrastructure · 1/35</h4>
+<h4>AWS ML Infrastructure · 1/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-Step%20Functions%20SDK-FF9900?logo=amazonaws&logoColor=white" height="24"> **[aws-step-functions-data-science-sdk-python](https://github.com/aws/aws-step-functions-data-science-sdk-python)** `★ 301` | [Package import silenced all third-party loggers by mutating root logger level](https://github.com/aws/aws-step-functions-data-science-sdk-python/pull/205) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AI Security · 1/35</h4>
+<h4>AI Security · 1/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-modelscan-DC143C?logo=shield&logoColor=white" height="24"> **[modelscan](https://github.com/protectai/modelscan)** `★ 801` | [Skip category name was absent from __str__; now shows [SCAN_NOT_SUPPORTED] etc. so users see why a file was skipped](https://github.com/protectai/modelscan/pull/400) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AI Agents & Memory · 1/35</h4>
+<h4>AI Agents & Memory · 1/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-semantic--kernel-00BCF2?logo=microsoft&logoColor=white" height="24"> **[semantic-kernel](https://github.com/microsoft/semantic-kernel)** `★ 28.8k` | [QdrantCollection == None / != None filter crashed with Pydantic ValidationError; uses IsNullCondition(is_null=PayloadField(key=...)) — FieldCondition.is_null absent in qdrant-client 1.10–1.12](https://github.com/microsoft/semantic-kernel/pull/15007) | `bug` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
-<h4>AI Agents & Security · 1/35</h4>
+<h4>AI Agents & Security · 1/34</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
