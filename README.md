@@ -31,7 +31,7 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 *Production bugs in AI infrastructure — LLM gateways, observability pipelines, model serving, and GPU compute — across codebases I ramp on in days, not weeks.*
 
-**35 contributions** across **22 repos** · **6 merged** · **1 approved**
+**35 contributions** across **22 repos** · **7 merged** · **1 approved**
 
 <h4>Model serving & document intelligence · 9/35</h4>
 
@@ -39,13 +39,13 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-AMD-ED1C24?logo=amd&logoColor=white" height="24"> **[rocm-libraries](https://github.com/ROCm/rocm-libraries)** `★ 470` | [hipDNN Python bindings missing Graph lifecycle APIs](https://github.com/ROCm/rocm-libraries/pull/15453) | [`API bindings`](case-studies/amd-rocm-hipdnn-python-bindings.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling](https://github.com/docling-project/docling)** `★ 70k` | [Non-Unicode .msg files crashed the email parser](https://github.com/docling-project/docling/pull/5439) | [`crash fix`](case-studies/docling-unicode-msg-crash.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
+| <img src="https://img.shields.io/badge/-Apple-000000?logo=apple&logoColor=white" height="24"> **[coreai-models](https://github.com/apple/coreai-models)** `★ 2.4k` | [Gemma 4 docs missing minimum RAM per device](https://github.com/apple/coreai-models/pull/561) | `docs` | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Qualcomm-3253DC?logo=qualcomm&logoColor=white" height="24"> **[aimet](https://github.com/qualcomm/aimet)** `★ 2.7k` | [ONNX export assigned encodings out of order on non-topological graphs](https://github.com/qualcomm/aimet/pull/4153) | [`bug fix`](case-studies/qualcomm-aimet-onnx-encoding-order.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Qualcomm-3253DC?logo=qualcomm&logoColor=white" height="24"> **[ai-hub-models](https://github.com/qualcomm/ai-hub-models)** `★ 1.3k` | [CLI commands lacked machine-readable output](https://github.com/qualcomm/ai-hub-models/pull/377) | [`feature`](case-studies/qualcomm-ai-hub-json-cli.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-serve](https://github.com/docling-project/docling-serve)** `★ 1.9k` | [Fallback filename suffix and version response typo](https://github.com/docling-project/docling-serve/pull/789) | [`bug fix`](case-studies/docling-serve-filename-suffix-version.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-serve](https://github.com/docling-project/docling-serve)** `★ 1.9k` | [Scratch dir cleanup condition inverted — leaked temp dirs](https://github.com/docling-project/docling-serve/pull/790) | [`bug fix`](case-studies/docling-serve-scratch-dir-cleanup.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling](https://github.com/docling-project/docling)** `★ 70k` | [Streaming VLM requests missing usage data â€” stream_options not sent](https://github.com/docling-project/docling/pull/5736) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-jobkit](https://github.com/docling-project/docling-jobkit)** `★ â€”` | [PLACEHOLDER mode still embedded full image data in JSON output](https://github.com/docling-project/docling-jobkit/pull/297) | `bug fix` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
-| <img src="https://img.shields.io/badge/-Apple-000000?logo=apple&logoColor=white" height="24"> **[coreai-models](https://github.com/apple/coreai-models)** `★ 2.4k` | [Gemma 4 docs missing minimum RAM per device](https://github.com/apple/coreai-models/pull/561) | `docs` | ![in review](https://img.shields.io/badge/in_review-e3b341?style=flat-square) |
 
 <h4>AWS AI Agents · 2/35</h4>
 
