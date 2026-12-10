@@ -181,7 +181,9 @@
     "description": "On-device AI model recipes",
     "fix": "Gemma 4 docs missing minimum RAM per device",
     "domain": "Model Serving & Document Intelligence",
-    "fix_type": "docs"
+    "fix_type": "docs",
+    "merged_override": true,
+    "case_study": "case-studies/apple-coreai-models-gemma4-ram-table.md"
   },
   {
     "owner": "qualcomm",
