@@ -277,7 +277,8 @@
     "domain": "AI Security & Agents",
     "fix_type": "security",
     "status": "accepted",
-    "close_reason": "Fix (transformers>=5.17.0) landed in upstream pyproject.toml independently on 2026-12-04"
+    "close_reason": "Fix (transformers>=5.17.0) landed in upstream pyproject.toml independently on 2026-12-04",
+    "case_study": "case-studies/crewai-transformers-cve.md"
   },
   {
     "owner": "OpenHands",
