@@ -162,7 +162,7 @@ def main():
     for pr in prs:
         status = get_pr_status(pr)
         print(f"  {pr['owner']}/{pr['repo']}#{pr['number']} -> {status}")
-        if status in ("closed", "inaccessible"):
+        if status not in ("merged", "approved"):
             continue
         domain = pr.get("domain", "Other")
         if domain not in domains:
