@@ -2,18 +2,6 @@
   {
     "owner": "BerriAI",
     "repo": "litellm",
-    "number": 52542,
-    "badge": "<img src=\"https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white\" height=\"24\">",
-    "display_name": "litellm",
-    "stars": "★ 63k",
-    "description": "AI gateway for 100+ LLM APIs",
-    "fix": "Missing images in Nova Canvas triggered retryable 500s instead of 400s",
-    "domain": "LLM Gateway & Runtime",
-    "fix_type": "error propagation"
-  },
-  {
-    "owner": "BerriAI",
-    "repo": "litellm",
     "number": 52850,
     "badge": "<img src=\"https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white\" height=\"24\">",
     "display_name": "litellm",
@@ -240,78 +228,6 @@
     "case_study": "case-studies/docling-serve-scratch-dir-cleanup.md"
   },
   {
-    "owner": "NVIDIA",
-    "repo": "garak",
-    "number": 2424,
-    "badge": "<img src=\"https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white\" height=\"24\">",
-    "display_name": "garak",
-    "stars": "★ 10k",
-    "description": "LLM vulnerability scanner",
-    "fix": "Homoglyph detector missed non-English refusals",
-    "domain": "AI Security & Agents",
-    "fix_type": "detector migration"
-  },
-  {
-    "owner": "NVIDIA",
-    "repo": "garak",
-    "number": 2597,
-    "badge": "<img src=\"https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white\" height=\"24\">",
-    "display_name": "garak",
-    "stars": "★ 10k",
-    "description": "LLM vulnerability scanner",
-    "fix": "GoogleTranslator auth_kwargs used before assignment on first call",
-    "domain": "AI Security & Agents",
-    "fix_type": "bug fix"
-  },
-  {
-    "owner": "NVIDIA",
-    "repo": "garak",
-    "number": 2598,
-    "badge": "<img src=\"https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white\" height=\"24\">",
-    "display_name": "garak",
-    "stars": "★ 10k",
-    "description": "LLM vulnerability scanner",
-    "fix": "Ollama HTTP 400/401/403 errors retried instead of failing fast",
-    "domain": "AI Security & Agents",
-    "fix_type": "error handling"
-  },
-  {
-    "owner": "NVIDIA",
-    "repo": "garak",
-    "number": 2599,
-    "badge": "<img src=\"https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white\" height=\"24\">",
-    "display_name": "garak",
-    "stars": "★ 10k",
-    "description": "LLM vulnerability scanner",
-    "fix": "Mistral HTTP 400/404 errors retried instead of failing fast",
-    "domain": "AI Security & Agents",
-    "fix_type": "error handling"
-  },
-  {
-    "owner": "NVIDIA",
-    "repo": "garak",
-    "number": 2600,
-    "badge": "<img src=\"https://img.shields.io/badge/-NVIDIA-76B900?logo=nvidia&logoColor=white\" height=\"24\">",
-    "display_name": "garak",
-    "stars": "★ 10k",
-    "description": "LLM vulnerability scanner",
-    "fix": "SQLiSuccess matched substrings like 'unsuccessful' as SQL injections",
-    "domain": "AI Security & Agents",
-    "fix_type": "false positive fix"
-  },
-  {
-    "owner": "ServiceNow",
-    "repo": "AgentLab",
-    "number": 343,
-    "badge": "<img src=\"https://img.shields.io/badge/-ServiceNow-62D84E?logo=servicenow&logoColor=white\" height=\"24\">",
-    "display_name": "AgentLab",
-    "stars": "★ 668",
-    "description": "Web agent benchmarking framework",
-    "fix": "LLM calls had no carbon or energy tracking",
-    "domain": "AI Security & Agents",
-    "fix_type": "observability"
-  },
-  {
     "owner": "oracle-university-labs",
     "repo": "ou-generativeai-pro",
     "number": 14,
@@ -321,7 +237,9 @@
     "description": "Oracle University GenAI labs",
     "fix": "Runtime crashes across agentic AI lab modules",
     "domain": "AI Security & Agents",
-    "fix_type": "crash fix"
+    "fix_type": "crash fix",
+    "status": "closed",
+    "close_reason": "Oracle OCA portal PDF download broken; CLA signing impossible after 2 follow-up requests"
   },
   {
     "owner": "crewAIInc",
@@ -357,7 +275,9 @@
     "description": "Framework for orchestrating autonomous AI agents",
     "fix": "transformers <5.17.0 exposed GHSA-x9r9-c232-4q39 RCE vulnerability",
     "domain": "AI Security & Agents",
-    "fix_type": "security"
+    "fix_type": "security",
+    "status": "accepted",
+    "close_reason": "Fix (transformers>=5.17.0) landed in upstream pyproject.toml independently on 2026-12-04"
   },
   {
     "owner": "OpenHands",
