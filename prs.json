@@ -2,6 +2,20 @@
   {
     "owner": "BerriAI",
     "repo": "litellm",
+    "number": 52542,
+    "badge": "<img src=\"https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white\" height=\"24\">",
+    "display_name": "litellm",
+    "stars": "★ 63k",
+    "description": "AI gateway for 100+ LLM APIs",
+    "fix": "Missing images in Nova Canvas triggered retryable 500s instead of 400s",
+    "domain": "LLM Gateway & Runtime",
+    "fix_type": "error propagation",
+    "state": "closed",
+    "close_reason": "Target files removed upstream in c7e41c2dd0 (retired Amazon Nova Canvas image translators, #57634)"
+  },
+  {
+    "owner": "BerriAI",
+    "repo": "litellm",
     "number": 52850,
     "badge": "<img src=\"https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white\" height=\"24\">",
     "display_name": "litellm",
