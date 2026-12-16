@@ -163,7 +163,9 @@
     "description": "Document conversion SDK for gen AI",
     "fix": "Streaming VLM requests missing usage data â€” stream_options not sent",
     "domain": "Model Serving & Document Intelligence",
-    "fix_type": "bug fix"
+    "fix_type": "bug fix",
+    "approved_by": "DanielNg0729",
+    "approved_at": "2026-12-16"
   },
   {
     "owner": "docling-project",
