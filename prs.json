@@ -9,7 +9,9 @@
     "description": "AI gateway for 100+ LLM APIs",
     "fix": "Unsupported providers crashed file endpoints with 500s",
     "domain": "LLM Gateway & Runtime",
-    "fix_type": "error propagation"
+    "fix_type": "error propagation",
+    "status": "closed",
+    "close_reason": "Closed by maintainer, not merged (2026-12-15)"
   },
   {
     "owner": "BerriAI",
@@ -33,7 +35,9 @@
     "description": "AI gateway for 100+ LLM APIs",
     "fix": "Batch listing errors reported wrong HTTP method from copy-paste",
     "domain": "LLM Gateway & Runtime",
-    "fix_type": "error handler"
+    "fix_type": "error handler",
+    "status": "closed",
+    "close_reason": "Closed by maintainer, not merged (2026-12-15)"
   },
   {
     "owner": "BerriAI",
@@ -399,7 +403,11 @@
     "description": "Bedrock AgentCore examples and infrastructure",
     "fix": "README referenced memory_observability.py that no longer exists in the repo",
     "domain": "AWS AI Agents",
-    "fix_type": "docs"
+    "fix_type": "docs",
+    "status": "merged",
+    "merged_at": "2026-12-16",
+    "merged_by": "wilmatos",
+    "case_study": "case-studies/awslabs-agentcore-samples-websearch-readme.md"
   },
   {
     "owner": "protectai",
