@@ -45,15 +45,16 @@
     "number": 53337,
     "badge": "<img src=\"https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white\" height=\"24\">",
     "display_name": "litellm",
-    "stars": "★ 63k",
+    "stars": "★ 65k",
     "description": "AI gateway for 100+ LLM APIs",
-    "fix": "Batch listing errors reported wrong HTTP method from copy-paste",
+    "fix": "Batch error handler named wrong operation — fix absorbed and credited by core team in #58851",
     "domain": "LLM Gateway & Runtime",
     "fix_type": "error handler",
     "status": "merged",
     "close_reason": "Superseded by core team PR #58851 — fix absorbed and credited",
     "case_study": "https://github.com/todkarsant/case-studies/blob/main/litellm-53337-operation-name-fix.md",
-    "credited_by": "kenneth-berri in BerriAI/litellm#58851"
+    "credited_by": "kenneth-berri in BerriAI/litellm#58851",
+    "merged_override": true
   },
   {
     "owner": "BerriAI",
