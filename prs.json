@@ -50,8 +50,10 @@
     "fix": "Batch listing errors reported wrong HTTP method from copy-paste",
     "domain": "LLM Gateway & Runtime",
     "fix_type": "error handler",
-    "status": "closed",
-    "close_reason": "Closed by maintainer, not merged (2026-12-15)"
+    "status": "merged",
+    "close_reason": "Superseded by core team PR #58851 — fix absorbed and credited",
+    "case_study": "https://github.com/todkarsant/case-studies/blob/main/litellm-53337-operation-name-fix.md",
+    "credited_by": "kenneth-berri in BerriAI/litellm#58851"
   },
   {
     "owner": "BerriAI",
