@@ -31,15 +31,15 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 
 *Production bugs in AI infrastructure — LLM gateways, observability pipelines, model serving, and GPU compute — across codebases I ramp on in days, not weeks.*
 
-**11 contributions** across **10 repos** · **10 merged** · **1 approved**
+**12 contributions** across **10 repos** · **11 merged** · **1 approved**
 
-<h4>LLM gateway & runtime · 1/11</h4>
+<h4>LLM gateway & runtime · 1/12</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-LiteLLM-FF6F00?logo=lightning&logoColor=white" height="24"> **[litellm](https://github.com/BerriAI/litellm)** `★ 65k` | [Batch error handler named wrong operation — fix absorbed and credited by core team in #58851](https://github.com/BerriAI/litellm/pull/53337) | [`error handler`](https://github.com/todkarsant/case-studies/blob/main/litellm-53337-operation-name-fix.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 
-<h4>Model serving & document intelligence · 7/11</h4>
+<h4>Model serving & document intelligence · 7/12</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
@@ -51,17 +51,18 @@ Currently researching **[evidence-to-action reliability in AI agents](https://gi
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-serve](https://github.com/docling-project/docling-serve)** `★ 1.9k` | [Fallback filename suffix and version response typo](https://github.com/docling-project/docling-serve/pull/789) | [`bug fix`](case-studies/docling-serve-filename-suffix-version.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-Docling-1A1A2E?logo=python&logoColor=white" height="24"> **[docling-serve](https://github.com/docling-project/docling-serve)** `★ 1.9k` | [Scratch dir cleanup condition inverted — leaked temp dirs](https://github.com/docling-project/docling-serve/pull/790) | [`bug fix`](case-studies/docling-serve-scratch-dir-cleanup.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 
-<h4>AI security & agents · 2/11</h4>
+<h4>AI security & agents · 2/12</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
 | <img src="https://img.shields.io/badge/-crewAI-FF5A1F?logo=data:image/svg+xml;base64,PHN2Zy8+&logoColor=white" height="24"> **[crewAI](https://github.com/crewAIInc/crewAI)** `★ 61k` | [transformers <5.17.0 exposed GHSA-x9r9-c232-4q39 RCE vulnerability](https://github.com/crewAIInc/crewAI/pull/10223) | [`security`](case-studies/crewai-transformers-cve.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-OpenHands-6366F1?logo=data:image/svg+xml;base64,PHN2Zy8+&logoColor=white" height="24"> **[software-agent-sdk](https://github.com/OpenHands/software-agent-sdk)** `★ 1.4k` | [RemoteWorkspace rejected pathlib.Path for working_dir](https://github.com/OpenHands/software-agent-sdk/pull/7069) | `type handling` | ![approved](https://img.shields.io/badge/approved-0969da?style=flat-square) |
 
-<h4>AWS AI Agents · 1/11</h4>
+<h4>AWS AI Agents · 2/12</h4>
 
 | Project | Fix | Type/Description | Status |
 | :-- | :-- | :--: | :--: |
+| <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [WebSearch tool lookup silently exited 0 on failure; now exits nonzero so callers can detect the error](https://github.com/awslabs/agentcore-samples/pull/2457) | `bug` | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 | <img src="https://img.shields.io/badge/-agentcore--samples-FF9900?logo=amazonaws&logoColor=white" height="24"> **[agentcore-samples](https://github.com/awslabs/agentcore-samples)** `★ 3.6k` | [README referenced memory_observability.py that no longer exists in the repo](https://github.com/awslabs/agentcore-samples/pull/2458) | [`docs`](case-studies/awslabs-agentcore-samples-websearch-readme.md) | ![merged](https://img.shields.io/badge/merged-2ea44f?style=flat-square) |
 
 <!-- AUTO:OSS:END -->
