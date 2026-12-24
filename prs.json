@@ -374,7 +374,9 @@
     "description": "AMD ROCm GPU compute libraries monorepo",
     "fix": "Direct exec-mask replacement left first span ungrouped, breaking DAG scheduler edges",
     "domain": "GPU Compute & Compiler",
-    "fix_type": "bug fix"
+    "fix_type": "bug fix",
+    "state": "open",
+    "rework": "c23bc09 (2026-12-23): scope EXEC_GROUP scheduling barrier to trailing groups only"
   },
   {
     "owner": "docling-project",
@@ -410,7 +412,11 @@
     "description": "Bedrock AgentCore examples and infrastructure",
     "fix": "WebSearch tool lookup silently exited 0 on failure; now exits nonzero so callers can detect the error",
     "domain": "AWS AI Agents",
-    "fix_type": "bug"
+    "fix_type": "bug",
+    "status": "merged",
+    "merged_at": "2026-12-24",
+    "merged_by": "wilmatos",
+    "case_study": "case-studies/awslabs-agentcore-websearch-exit-nonzero.md"
   },
   {
     "owner": "awslabs",
