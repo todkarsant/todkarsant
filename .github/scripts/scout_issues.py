@@ -71,12 +71,12 @@ def fetch_recent_issues(owner, repo, since_iso):
 def has_competing_pr(owner, repo, issue_number):
     """Check if any open PR references this issue number."""
     endpoint = f"repos/{owner}/{repo}/pulls?state=open&per_page=30"
-    jq = f'[.[] | select(.body != null and (.body | test("#{issue_number}"))) | .number]'
+    jq = f'[.[] | select(.body != null and (.body | test("#{issue_number}\\\\b"))) | .number]'
     result = gh_api(endpoint, jq)
     if result and len(result) > 0:
         return True
 
-    jq_title = f'[.[] | select(.title | test("#{issue_number}")) | .number]'
+    jq_title = f'[.[] | select(.title | test("#{issue_number}\\\\b")) | .number]'
     result = gh_api(endpoint, jq_title)
     return bool(result and len(result) > 0)
 
@@ -129,22 +129,31 @@ def compute_confidence(issue, competition):
     """Compute confidence level for an issue."""
     comments = issue.get("comments", 0)
     lower_labels = {l.lower() for l in issue.get("labels", [])}
-    is_bug = bool(lower_labels & {"bug"})
+    title = issue.get("title", "")
+    is_bug = any("bug" in l for l in lower_labels) or bool(re.search(r"(?i)\bbug\b|^\[bug\]", title))
 
     if competition == "hot":
         return "LOW"
 
-    if is_bug and comments == 0:
-        if competition == "slow":
-            return "HIGH"
+    if comments > 0:
+        return "LOW"
+
+    if is_bug:
         return "HIGH"
 
-    if comments == 0:
-        if competition == "slow":
-            return "HIGH"
-        return "MEDIUM"
+    if competition == "slow":
+        return "HIGH"
 
-    return "LOW"
+    return "MEDIUM"
+
+
+def sanitize_markdown_table_cell(text):
+    """Sanitize text for inclusion in a Markdown table cell."""
+    if not text:
+        return ""
+    text = text.replace("\r\n", " ").replace("\n", " ").replace("\r", " ")
+    text = text.replace("|", "\\|")
+    return text.strip()
 
 
 def scout_repo(owner, repo, since_iso, competition="normal"):
@@ -219,8 +228,9 @@ def build_issue_body(targets, scan_time):
         repo = f"`{t['owner']}/{t['repo']}`"
         issue_link = f"[#{t['number']}]({t['url']})"
         conf_badge = {"HIGH": "\u2705", "MEDIUM": "\u26a0\ufe0f", "LOW": "\u274c"}.get(t["confidence"], "")
+        clean_title = sanitize_markdown_table_cell(t["title"])
         lines.append(
-            f"| {conf_badge} {t['confidence']} | {repo} | {issue_link} | {t['title']} | {t['competition']} | {t['comments']} |"
+            f"| {conf_badge} {t['confidence']} | {repo} | {issue_link} | {clean_title} | {t['competition']} | {t['comments']} |"
         )
 
     lines.append(
@@ -295,24 +305,11 @@ def main():
         owner = repo_def["owner"]
         repo = repo_def["repo"]
         competition = repo_def.get("competition", "normal")
-        try:
-            targets = scout_repo(owner, repo, since_iso, competition)
-            if targets:
-                print(f"  {owner}/{repo}: {len(targets)} unclaimed issue(s)")
-                all_targets.extend(targets)
-            else:
-                print(f"  {owner}/{repo}: no new issues")
-        except Exception as e:
-            print(f"  {owner}/{repo}: error - {e}")
+        targets = scout_repo(owner, repo, since_iso, competition)
+        all_targets.extend(targets)
 
     body = build_issue_body(all_targets, scan_time)
-
-    if all_targets:
-        create_or_update_issue(body, scan_date)
-    else:
-        print("No new unclaimed issues found. Skipping issue creation.")
-
-    print(f"\nDone. {len(all_targets)} total target(s) found.")
+    create_or_update_issue(body, scan_date)
 
 
 if __name__ == "__main__":
