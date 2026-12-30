@@ -169,7 +169,8 @@
     "fix_type": "bug fix",
     "approved_by": "DanielNg0729",
     "approved_at": "2026-12-29",
-    "merged_at": "2026-12-30"
+    "merged_at": "2026-12-30",
+    "case_study": "https://github.com/todkarsant/todkarsant/blob/main/case-studies/docling-streaming-usage-fix.md"
   },
   {
     "owner": "docling-project",
