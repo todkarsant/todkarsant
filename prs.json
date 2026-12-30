@@ -164,11 +164,12 @@
     "display_name": "docling",
     "stars": "★ 70k",
     "description": "Document conversion SDK for gen AI",
-    "fix": "Streaming VLM requests missing usage data â€” stream_options not sent",
+    "fix": "Streaming VLM requests missing usage data — stream_options not sent",
     "domain": "Model Serving & Document Intelligence",
     "fix_type": "bug fix",
     "approved_by": "DanielNg0729",
-    "approved_at": "2026-12-16"
+    "approved_at": "2026-12-29",
+    "merged_at": "2026-12-30"
   },
   {
     "owner": "docling-project",
@@ -376,7 +377,9 @@
     "domain": "GPU Compute & Compiler",
     "fix_type": "bug fix",
     "state": "open",
-    "rework": "c23bc09 (2026-12-23): scope EXEC_GROUP scheduling barrier to trailing groups only"
+    "rework": "c23bc09 (2026-12-23): scope EXEC_GROUP scheduling barrier to trailing groups only",
+    "approved_by": "SamuelReeder",
+    "approved_at": "2026-12-29"
   },
   {
     "owner": "docling-project",
